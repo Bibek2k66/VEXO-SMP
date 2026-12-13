@@ -1,9 +1,8 @@
 {
-  "serverName": "Fill server name here",
-  "serverIp": "example.com",
-  "bedrockPort": 19132,
-  "bedrockPlayersCanJoin": true, 
-  "discordLink": "https://discord.gg/S763GafZPR",
+  "serverName": "VEXO SMP",
+  "serverIp": "vexosmp.minecraft.pe:25569",
+  "bedrockPlayersCanJoin": false, 
+  "discordLink": "https://discord.gg/cVA78S336D",
   "logoPath": "logo.jpg",
   "defaultColour": "red",
   "_defaultColourHelp": "Choose red, blue, yellow, purple, white, pink, or orange."
