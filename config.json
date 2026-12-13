@@ -3,7 +3,7 @@
   "serverIp": "vexosmp.minecraft.pe:25569",
   "bedrockPlayersCanJoin": false, 
   "discordLink": "https://discord.gg/cVA78S336D",
-  "logoPath": "logo.jpg",
+  "logoPath": "image.png",
   "defaultColour": "red",
   "_defaultColourHelp": "Choose red, blue, yellow, purple, white, pink, or orange."
 }
