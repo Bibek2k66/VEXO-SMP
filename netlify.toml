@@ -1,0 +1,6 @@
+# This is a plain static site (index.html + config.json + image.png).
+# There is no build step, so the repository root is published as-is.
+# These settings override the "hugo" / "public" values set in the Netlify UI.
+[build]
+  command = "echo 'Static site: no build step required'"
+  publish = "."
